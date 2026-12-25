@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-25-como-apuntar-antena",
+ "aprobado": true,
+ "archivo": "shorts/2026-12-25-como-apuntar-antena.mp4",
+ "sha256": "9e6d50487ebcca4a0327de94c8ac35975a6a45c5ef236b8150cc251d1d08d351",
+ "titulo": "Cómo apuntar una antena Ubiquiti LiteBeam y mejorar la señal",
+ "descripcion": "Gira despacio, pasa el punto más fuerte y devuélvete. Primero de lado y después de arriba a abajo, moviendo una sola antena a la vez. Mientras más cerca de cero esté el número en dBm, mejor. En el techo usa arnés y aléjate de los cables eléctricos. ¿Qué antena tienes tú?\n\n#Ubiquiti #LiteBeam #Antenas #Wisp #Internet",
+ "etiquetas": [
+  "litebeam m5",
+  "litebeam 5ac",
+  "ubiquiti",
+  "configurar antena ubiquiti",
+  "apuntar antena",
+  "wisp",
+  "dbm"
+ ],
+ "publicar": "2026-12-25T17:00:00-04:00"
+}
