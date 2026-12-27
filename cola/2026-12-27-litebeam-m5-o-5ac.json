@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-27-litebeam-m5-o-5ac",
+ "aprobado": true,
+ "archivo": "shorts/2026-12-27-litebeam-m5-o-5ac.mp4",
+ "sha256": "e8fb2ccb4e22f3504c037c6df3a3e5ee6a2cf0285d6aeff04e5535006c93111c",
+ "titulo": "LiteBeam M5 o 5AC: diferencias y cuál NO se conecta con la otra",
+ "descripcion": "Las dos trabajan en 5 GHz, pero la M5 trae puerto de 100 Mbps y la 5AC de 1000. Lo más importante es la antena principal: si es AC, la M5 se puede conectar en modo mixto (airOS 8 en la AC, airOS 6 en la M5). Si la principal es M, la 5AC no se conecta. Por eso, si vas a cambiar, empieza por la principal. En altura usa arnés y aléjate de los cables eléctricos. ¿Cuál tienes tú?\n\n#Ubiquiti #LiteBeam #Antenas #Wisp #Redes",
+ "etiquetas": [
+  "litebeam m5",
+  "ubiquiti litebeam m5",
+  "litebeam 5ac",
+  "litebeam ac gen2",
+  "configurar antena ubiquiti",
+  "airmax",
+  "wisp"
+ ],
+ "publicar": "2026-12-27T12:00:00-04:00"
+}

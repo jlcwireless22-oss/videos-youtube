@@ -1,0 +1,17 @@
+{
+ "id": "2026-12-27-calendario-familiar-raspberry-pi",
+ "aprobado": true,
+ "archivo": "shorts/2026-12-27-calendario-familiar-raspberry-pi.mp4",
+ "sha256": "d00f60ea432b2832214a31b89418a847b2d3c74a5fa7c84fbca9505e90a11046",
+ "titulo": "Calendario familiar con Raspberry Pi y un monitor viejo (gratis)",
+ "descripcion": "Conecta una Raspberry Pi 2, 3, 4 o 5 a un monitor, instala MagicMirror² y pega la dirección secreta en formato iCal de tu Google Calendar. Usa Raspberry Pi OS con escritorio, no la versión Lite. No compartas esa dirección: quien la tenga puede ver tu calendario. Si se te escapa, toca Restablecer. ¿Qué pondrías primero?\n\n#RaspberryPi #MagicMirror #Domotica #CasaInteligente",
+ "etiquetas": [
+  "raspberry pi",
+  "calendario familiar",
+  "magicmirror",
+  "proyectos raspberry pi",
+  "google calendar",
+  "domotica"
+ ],
+ "publicar": "2026-12-27T17:00:00-04:00"
+}
