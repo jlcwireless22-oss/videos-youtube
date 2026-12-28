@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-28-router-viejo-punto-de-acceso",
+ "aprobado": true,
+ "archivo": "shorts/2026-12-28-router-viejo-punto-de-acceso.mp4",
+ "sha256": "f0470e8cab8f56c3e615aca46f28064a57a6ea7e6f15cff05d837ef35a9a78dc",
+ "titulo": "Router viejo como punto de acceso: WiFi donde no llega la señal",
+ "descripcion": "Activa el modo punto de acceso (AP) y conéctalo por cable al router principal, en el puerto que indique el manual. ¿No trae ese modo? Cámbiale la dirección para que no choque con el principal, desactiva su DHCP y conéctalos de LAN a LAN. Si ya no recibe actualizaciones, mejor no lo uses. ¿Qué modelo tienes guardado?\n\n#Router #WiFi #PuntoDeAcceso #Redes",
+ "etiquetas": [
+  "router viejo",
+  "router como punto de acceso",
+  "modo punto de acceso",
+  "ampliar señal wifi",
+  "dhcp",
+  "access point",
+  "redes"
+ ],
+ "publicar": "2026-12-28T17:00:00-04:00"
+}
