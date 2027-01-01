@@ -1,0 +1,18 @@
+{
+ "id": "2027-01-01-alexa-bombillo-no-responde",
+ "aprobado": true,
+ "archivo": "shorts/2027-01-01-alexa-bombillo-no-responde.mp4",
+ "sha256": "4ea882291663bdce6103639989d290695300280e449280425034975373a90dd2",
+ "titulo": "Alexa no prende la luz: qué hacer si dice que tu bombillo no responde",
+ "descripcion": "Deja prendido el interruptor de la pared y prueba el bombillo en la app de su marca. Si ahí no prende, revisa el bombillo o el WiFi. Si prende, desactiva el skill de esa marca en la app de Alexa, actívalo otra vez, entra con tu cuenta y busca dispositivos. Quizás tengas que volver a ponerlo en su grupo. Los menús pueden cambiar. ¿Qué marca es el tuyo?\n\n#Alexa #Domotica #CasaInteligente #BombilloInteligente",
+ "etiquetas": [
+  "alexa prende la luz",
+  "alexa no prende la luz",
+  "alexa no responde",
+  "bombillo inteligente",
+  "skill alexa",
+  "alexa",
+  "domotica"
+ ],
+ "publicar": "2027-01-01T20:00:00-04:00"
+}
