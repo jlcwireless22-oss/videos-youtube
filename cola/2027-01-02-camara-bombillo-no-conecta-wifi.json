@@ -1,0 +1,18 @@
+{
+ "id": "2027-01-02-camara-bombillo-no-conecta-wifi",
+ "aprobado": true,
+ "archivo": "shorts/2027-01-02-camara-bombillo-no-conecta-wifi.mp4",
+ "sha256": "cd391a70c794edadff9f884b3254931f8cc28e2c5566946e5af3848414b5e1ef",
+ "titulo": "¿Tu cámara o bombillo no conecta al WiFi? Revisa si es 2.4 o 5 GHz",
+ "descripcion": "Muchas cámaras y bombillos inteligentes solo usan la red de 2.4 GHz. Conecta tu celular a esa red y configura el equipo otra vez. ¿Te sale una sola red? En TP-Link: app Tether, Más, Ajustes de Wi-Fi, desactiva Smart Connect y ponle nombre a cada una. Deja el nombre y la clave de siempre en la de 2.4 para que tus equipos viejos sigan conectados. Los menús cambian según la marca. ¿Cuál te está fallando a ti?\n\n#WiFi #Router #CamaraWiFi #BombilloInteligente #Domotica",
+ "etiquetas": [
+  "camara no conecta al wifi",
+  "bombillo inteligente no conecta",
+  "wifi 2.4 o 5 ghz",
+  "smart connect",
+  "red 2.4 ghz",
+  "router wifi",
+  "domotica"
+ ],
+ "publicar": "2027-01-02T12:00:00-04:00"
+}
